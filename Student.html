@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+  <link rel="stylesheet" href="Student.css" />
+<body>
+
+  <div class="dashboard-container">
+    
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">
+          LMS<span>™</span>
+        </div>
+        <div class="subtitle">Student Account</div>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          Overview
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fa-solid fa-graduation-cap"></i>
+          Course
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fa-solid fa-message"></i>
+          Chat
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fa-solid fa-folder"></i>
+          Resources
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fa-solid fa-user"></i>
+          Profile
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fa-solid fa-gear"></i>
+          Settings
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+      <!-- HEADER -->
+      <header class="header">
+        <div class="welcome-block">
+          <span class="welcome-title">Welcome back</span>
+          <span class="welcome-name">Hi Samsung</span>
+        </div>
+
+        <div class="search-bar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search" />
+        </div>
+
+        <div class="header-actions">
+          <a href="#" class="classes-link">My Classes</a>
+          <i class="fa-regular fa-bell header-icon"></i>
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop" alt="User Avatar" class="user-avatar" />
+        </div>
+      </header>
+
+      <!-- TOP SECTION: PROMO & CALENDAR -->
+      <section class="top-grid">
+
+        <!-- PROMO BANNER -->
+        <div class="promo-banner">
+          <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=800&auto=format&fit=crop" alt="VR Headset" class="vr-overlay" />
+          <div class="promo-content">
+            <div class="promo-title">GET 50% OFF</div>
+            <div class="promo-subtitle">ON YOUR NEW COURSE</div>
+            <button class="btn-explore">EXPLORE</button>
+          </div>
+        </div>
+
+        <!-- CALENDAR -->
+        <div class="card calendar-card">
+          <div class="card-header">
+            <span class="card-title">Calendar</span>
+            <span class="date-label">Sep 2023</span>
+          </div>
+
+          <div class="cal-grid">
+            <!-- Row 1 -->
+            <div class="cal-cell c-navy"></div>
+            <div class="cal-cell c-navy"></div>
+            <div class="cal-cell c-navy"></div>
+            <div class="cal-cell c-navy"></div>
+            <div class="cal-cell c-navy"></div>
+            <!-- Row 2 -->
+            <div class="cal-cell c-brown"></div>
+            <div class="cal-cell c-brown"></div>
+            <div class="cal-cell c-brown"></div>
+            <div class="cal-cell c-brown"></div>
+            <div class="cal-cell c-brown"></div>
+            <!-- Row 3 -->
+            <div class="cal-cell c-teal"></div>
+            <div class="cal-cell c-teal"></div>
+            <div class="cal-cell c-teal"></div>
+            <div class="cal-cell c-teal"></div>
+            <div class="cal-cell c-teal"></div>
+            <!-- Row 4 -->
+            <div class="cal-cell c-purple"></div>
+            <div class="cal-cell c-purple"></div>
+            <div class="cal-cell c-purple"></div>
+            <div class="cal-cell c-purple"></div>
+            <div class="cal-cell c-purple"></div>
+            <!-- Row 5 -->
+            <div class="cal-cell c-green"></div>
+            <div class="cal-cell c-green"></div>
+            <div class="cal-cell c-green"></div>
+            <div class="cal-cell c-green"></div>
+            <div class="cal-cell c-green"></div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- MIDDLE SECTION: PROGRESS, TO-DO, GRAPH -->
+      <section class="middle-grid">
+
+        <!-- PROGRESS CARD -->
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">Progress</span>
+            <a href="#" class="report-link">
+              <i class="fa-regular fa-file-lines"></i> Report
+            </a>
+          </div>
+
+          <div style="font-size: 10px; color: #64748b; font-weight: 600;">Profile</div>
+          <div style="font-size: 9px; font-weight: 700; color: #394574; margin-top: 4px;">Progress :</div>
+
+          <div class="progress-bars">
+            <div class="p-bar b-green"></div>
+            <div class="p-bar b-brown"></div>
+            <div class="p-bar b-navy"></div>
+            <div class="p-bar b-purple"></div>
+          </div>
+
+          <div class="metrics-row">
+            <span>Assignments : 28</span>
+            <span>Reasoning : 14</span>
+            <span>Notes : 45</span>
+          </div>
+
+          <div class="metrics-summary">
+            <span>Courses : 17</span>
+            <span>Tests : 45</span>
+          </div>
+        </div>
+
+        <!-- TO-DO LIST CARD -->
+        <div class="card">
+          <div class="card-title">To-Do List</div>
+          <div class="todo-grid">
+            <div class="todo-box b-green"></div>
+            <div class="todo-box b-purple"></div>
+            <div class="todo-box b-navy"></div>
+            <div class="todo-box b-brown"></div>
+          </div>
+        </div>
+
+        <!-- GRAPH CARD -->
+        <div class="card graph-card">
+          <div class="card-title">Graph</div>
+          <svg class="graph-svg" viewBox="0 0 200 80">
+            <!-- Line 1 (Pink) -->
+            <path d="M 0,50 Q 50,60 100,10 T 150,40 200,30" fill="none" stroke="#ec4899" stroke-width="2"/>
+            <circle cx="100" cy="10" r="3" fill="#ec4899"/>
+            <circle cx="150" cy="40" r="3" fill="#ec4899"/>
+
+            <!-- Line 2 (Orange) -->
+            <path d="M 0,60 Q 50,65 100,30 T 150,50 200,45" fill="none" stroke="#f97316" stroke-width="2"/>
+            <circle cx="100" cy="30" r="3" fill="#f97316"/>
+
+            <!-- Line 3 (Green) -->
+            <path d="M 0,70 Q 50,72 100,45 T 150,65 200,60" fill="none" stroke="#22c55e" stroke-width="2"/>
+            <circle cx="100" cy="45" r="3" fill="#22c55e"/>
+          </svg>
+        </div>
+
+      </section>
+
+      <!-- BOTTOM SECTION: COURSES & TASKS -->
+      <section class="bottom-grid">
+
+        <!-- COURSES -->
+        <div class="card">
+          <div class="card-title" style="margin-bottom: 12px;">Courses</div>
+          
+          <div class="courses-nav">
+            <span class="c-nav-item">My Courses</span>
+            <span class="c-nav-item active">All Courses</span>
+            <span class="c-nav-item">Completed</span>
+          </div>
+
+          <div class="course-item">
+            <div class="course-name">Java</div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 48%;"></div>
+            </div>
+          </div>
+
+          <div class="course-item">
+            <div class="course-name">SQL</div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 22%;"></div>
+            </div>
+          </div>
+
+          <div class="course-item">
+            <div class="course-name">Python</div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 68%;"></div>
+            </div>
+          </div>
+
+          <div class="course-item">
+            <div class="course-name">Ruby</div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 40%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- UPCOMING TASKS -->
+        <div class="card">
+          <div class="card-title" style="margin-bottom: 12px;">Upcoming Tasks</div>
+          <div class="task-list">
+            <div class="task-item">
+              <span class="task-title">alma.lawson@example.com</span>
+              <span class="task-time">5 hours ago</span>
+            </div>
+            <div class="task-item">
+              <span class="task-title">tim.jennings@example.com</span>
+              <span class="task-time">2 months ago</span>
+            </div>
+            <div class="task-item">
+              <span class="task-title">debra.holt@example.com</span>
+              <span class="task-time">15 minutes ago</span>
+            </div>
+            <div class="task-item">
+              <span class="task-title">willie.jennings@example.com</span>
+              <span class="task-time">5 hours ago</span>
+            </div>
+            <div class="task-item">
+              <span class="task-title">georgia.young@example.com</span>
+              <span class="task-time">2 months ago</span>
+            </div>
+            <div class="task-item">
+              <span class="task-title">michelle.rivera@example.com</span>
+              <span class="task-time">2 weeks ago</span>
+            </div>
+            <div class="task-item">
+              <span class="task-title">bill.sanders@example.com</span>
+              <span class="task-time">1 month ago</span>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
